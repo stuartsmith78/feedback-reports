@@ -1795,3 +1795,25 @@ Parts of those pages were read only as summaries.
 
 Checked before filing: a separate agent compared the draft with the raw logs and
 its corrections were applied. Privacy scan of both files: 0 hits.
+
+
+2026-12-28 16:57  SENT: skipped-project-instruction-not-disclosed
+
+User-reported: the report was sent. Channel and whether the abstract went with it
+were not stated. The full report is marked -SUBMITTED; the abstract is not, until
+the user says so. Acknowledgement: NOT RECEIVED YET. The user will say when it is.
+
+    file                 sent             acknowledged
+    ---------------------------------------------------
+    full report          yes              not yet
+    abstract             not stated       not stated
+
+The -SUBMITTED copy is the text committed in 29be1ef. It has not been compared
+with the attachment that was sent.
+
+
+2026-12-28 16:57  ACKNOWLEDGED: the mobile app feedback
+
+User-reported: the acknowledgement for the mobile app feedback has been received.
+No report about the mobile app was found in this repository (file names and this
+log searched for mobile, android, remote and phone), so there is no file to mark.
