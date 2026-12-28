@@ -1779,3 +1779,19 @@ question. The facts were never hard to obtain; they were never asked for.
 The cost was not the wrong table. It was a filtering hypothesis, two
 discriminating axes, a recommended probe and a paragraph of self-congratulation,
 all published to a public repository, all downstream of a pronoun.
+
+
+2026-12-27  FILED, NOT SENT: skipped-project-instruction-not-disclosed
+
+Report and abstract committed to this repository. Nothing has been sent to any
+channel yet, so there is no -SUBMITTED copy. Sending is the user's step.
+
+Classification: product thinness, for the missing disclosure only. The skipping
+itself is documented behavior (long CLAUDE.md files reduce adherence; rules that
+must hold belong in hooks), and the report says so. Operating skill is ruled out
+for the disclosure: the memory, best practices and hooks pages were searched for
+any statement that Claude reports a skipped instruction, and none was found.
+Parts of those pages were read only as summaries.
+
+Checked before filing: a separate agent compared the draft with the raw logs and
+its corrections were applied. Privacy scan of both files: 0 hits.

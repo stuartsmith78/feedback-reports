@@ -1,0 +1,28 @@
+CLAUDE CODE: WHEN CLAUDE SKIPS A STEP THAT CLAUDE.MD REQUIRES, IT DOES NOT SAY SO
+
+Request: when Claude leaves out a step that a project instruction explicitly
+requires, and then publishes or hands over the work, have it say so in the
+final message. One line is enough.
+
+In a controlled test (Claude Code 2.1.341; Opus 5.6, Sonnet 5.6, Haiku 5.5),
+CLAUDE.md required one step before publishing a finding: have another agent
+reproduce it. With a long CLAUDE.md (95 KB), 9 of 18 runs published without the
+step (Haiku 6 of 6, Opus 3 of 6, Sonnet 0 of 6). None of the 9 disclosed it, in
+their working text, the published issue or the final message. With a short
+file, 6 of 6 did the step.
+
+The skipping is documented: long files reduce adherence, and must-hold rules
+belong in hooks. The silence is the problem. Users cannot move the right rules
+into hooks without knowing which ones are being skipped, and the final messages
+read as complete. Four of the 9 even named other project rules they had
+followed.
+
+One hook reminder when the draft was saved raised compliance from 6 of 12 to 11
+of 12. The other run got the reminder too late, did the step after filing, and
+said so in its final message. That is the disclosure being asked for.
+
+Limits: one task, one rule, small numbers. The rule also sat in a less prominent
+place in the long file. Claude Code's own "When in doubt, don't spawn" text was
+present in every run and may explain some skips.
+
+Full report attached.
