@@ -1817,3 +1817,15 @@ with the attachment that was sent.
 User-reported: the acknowledgement for the mobile app feedback has been received.
 No report about the mobile app was found in this repository (file names and this
 log searched for mobile, android, remote and phone), so there is no file to mark.
+
+
+2026-12-28 23:34  ACKNOWLEDGED: the feedback sent to Anthropic
+
+User-reported: "Note that the feedback sent to Anthropic has been acknowledged".
+The only report waiting for one was skipped-project-instruction-not-disclosed
+(sent 2026-12-28), so this entry closes it. The user did not name the file.
+
+    file                 sent             acknowledged
+    ---------------------------------------------------
+    full report          yes              yes, 2026-12-28
+    abstract             not stated       not stated
